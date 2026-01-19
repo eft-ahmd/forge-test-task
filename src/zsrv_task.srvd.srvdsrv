@@ -1,0 +1,4 @@
+@EndUserText.label: 'TASK Service'
+define service ZSRV_TASK {
+  expose ZR_TASK;
+}
